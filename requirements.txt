@@ -41,3 +41,7 @@ virtualenv>=20.29,<21.0
 watchdog>=6.0,<7.0
 websocket-client>=1.8,<2.0
 yarl>=1.18,<2.0
+streamlit
+pandas
+requests
+pycountry
